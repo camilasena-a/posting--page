@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posting Page - Criar Post</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h1>Posting Page</h1>
+    </nav>
+
+    <main>
+        <section class="form-section">
+            <article>
+                <h2>Criar Novo Post</h2>
+                <form id="form-post">
+                    <div class="form-group">
+                        <label for="titulo">Título do Post:</label>
+                        <input 
+                            type="text" 
+                            id="titulo" 
+                            name="titulo" 
+                            placeholder="Digite o título do seu post"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="conteudo">Conteúdo do Post:</label>
+                        <textarea 
+                            id="conteudo" 
+                            name="conteudo" 
+                            rows="6" 
+                            placeholder="Escreva o conteúdo do seu post aqui..."
+                            required
+                        ></textarea>
+                    </div>
+                    
+                    <button type="submit" id="btn-enviar">Publicar Post</button>
+                </form>
+            </article>
+        </section>
+
+        <section class="output-section">
+            <article>
+                <h2>Post Publicado</h2>
+                <div id="post-renderizado">
+                    <h2 id="renderizador-titulo"></h2>
+                    <p id="renderizador-conteudo"></p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Posting Page - Desenvolvido com JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
